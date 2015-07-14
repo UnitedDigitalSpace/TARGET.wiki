@@ -1,1 +1,1 @@
-![](https://dl.dropboxusercontent.com/u/75483211/Channel%20Kit/images/buttons/frontpage/Target%20TM.jpg)
+![](https://dl.dropboxusercontent.com/u/75483211/Channel%20Kit/Clipart%20Library/Money/moneybill.jpg)
